@@ -1,0 +1,6 @@
+Think about making wrist double rotateable
+add a better support structure to frame
+find a way to add hinge (there is lots of pressure resting on the servo)
+ - can add a circle hinge to the bottom (POI 1)
+ - can make each further arm smaller and the servo inside
+ - do i actually need this support? let's look at the shoulder servo. About 200ish grams would rest on it in the least ideal scenario.
