@@ -1,0 +1,4 @@
+3 miuzei MG996R Servo motors (152kg.cm torque)
+ESP32
+2 MG90S
+5 pots
