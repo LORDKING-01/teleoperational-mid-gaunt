@@ -7,3 +7,5 @@ find a way to add hinge (there is lots of pressure resting on the servo)
  - do i actually need this support? let's look at the shoulder servo. About 200ish grams would rest on it in the least ideal scenario.
 Will just wait until i get the parts and see if its capable of the work.
 Also will wait to get insets for the brackets from the servo addons.
+What if it was the servo that moved instead of the motor? we don't lose much torque availability (ex) https://makerworld.bblmw.com/makerworld/model/USc9f69a8b18200c/design/2025-04-06_d7c7c03d4135c8.gif?x-oss-process=image/resize,w_1000/format,webp
+Servo gear on one side, bearing on other if necessary
