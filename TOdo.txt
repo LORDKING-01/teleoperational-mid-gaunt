@@ -12,3 +12,8 @@ Servo gear on one side, bearing on other if necessary
 
 bearing tolerances work assuming its printed solid side up
 servo mounts can be elastic fitted instead of screwed in
+
+buy superglue
+find a way to mount with load-bearing bearing
+
+tested new cutout stuff for tolereances
